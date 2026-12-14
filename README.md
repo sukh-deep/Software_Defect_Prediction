@@ -57,7 +57,27 @@ pip install -r requirements.txt
 The experimental results and performance graphs
 are stored in the results folder.
 
+
 ## Conclusion
 Feature selection does not consistently improve
 prediction performance. Its effectiveness depends
 on the dataset, model and selected feature size.
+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
+
+
+## Dataset Setup
+
+The KC1 and CM1 datasets are available from the
+NASA PROMISE dataset repository.
+
+Download the datasets using:
+
+```bash
+mkdir -p datasets
+
+curl -L https://raw.githubusercontent.com/ApoorvaKrisna/NASA-promise-dataset-repository/main/kc1.csv -o datasets/kc1.csv
+
+curl -L https://raw.githubusercontent.com/ApoorvaKrisna/NASA-promise-dataset-repository/main/cm1.csv -o datasets/cm1.csv
+```
+
+Run main.py to generate the cleaned datasets.
